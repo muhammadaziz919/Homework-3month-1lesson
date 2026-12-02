@@ -13,3 +13,4 @@ elif x > 0 and y < 0:
     print("4-chorak")
 else:
     print("Nuqta koordinata o'qida joylashgan")
+
